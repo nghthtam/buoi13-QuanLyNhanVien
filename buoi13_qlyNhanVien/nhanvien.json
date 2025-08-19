@@ -1,0 +1,19 @@
+{
+  "$type": "System.Collections.Generic.List`1[[NhanVien, buoi13_qlyNhanVien]], System.Private.CoreLib",
+  "$values": [
+    {
+      "$type": "NhanVienVanPhong, buoi13_qlyNhanVien",
+      "GioOT": 20,
+      "Ma": "1",
+      "Ten": "VP 1",
+      "Luong": 5000.0
+    },
+    {
+      "$type": "NhanVienSanXuat, buoi13_qlyNhanVien",
+      "SoSanPham": 50,
+      "Ma": "2",
+      "Ten": "SX 1",
+      "Luong": 5000.0
+    }
+  ]
+}

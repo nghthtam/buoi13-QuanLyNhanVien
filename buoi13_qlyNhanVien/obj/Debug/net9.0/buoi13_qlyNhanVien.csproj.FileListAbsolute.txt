@@ -1,0 +1,17 @@
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\buoi13_qlyNhanVien.exe
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\buoi13_qlyNhanVien.deps.json
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\buoi13_qlyNhanVien.runtimeconfig.json
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\buoi13_qlyNhanVien.dll
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\buoi13_qlyNhanVien.pdb
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.AssemblyInfoInputs.cache
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.AssemblyInfo.cs
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.csproj.CoreCompileInputs.cache
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.dll
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\refint\buoi13_qlyNhanVien.dll
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.pdb
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.genruntimeconfig.cache
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\ref\buoi13_qlyNhanVien.dll
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_qlyNhanVien.csproj.AssemblyReference.cache
+D:\Workspace\Dotnet04\BaiHoc\Buoi13-QuanLyNhanVien\buoi13_qlyNhanVien\obj\Debug\net9.0\buoi13_q.D45CB920.Up2Date

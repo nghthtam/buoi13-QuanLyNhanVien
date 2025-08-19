@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2l1XdDOvTBE=",
+  "success": true,
+  "projectFilePath": "D:\\Workspace\\Dotnet04\\BaiHoc\\Buoi13-QuanLyNhanVien\\buoi13_qlyNhanVien\\buoi13_qlyNhanVien.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\thanh\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.0\\microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",
+    "C:\\Users\\thanh\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\thanh\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
